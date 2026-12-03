@@ -1,6 +1,6 @@
 # skillshub
 
-可复用的 Agent Skill 集合。当前收录 **4 个 skill** · **v1**（其中 2 个为 README 外部引用）。
+可复用的 Agent Skill 集合。当前收录 **5 个 skill** · **v1**（其中 3 个为 README 外部引用）。
 
 ## 目录
 
@@ -10,6 +10,7 @@
   - [pdf-to-html](#pdf-to-html)
   - [lieflat-less-ai-tone](#lieflat-less-ai-tone)
   - [diagram-design](#diagram-design)
+  - [bestpaper-writing](#bestpaper-writing)
 - [安装](#安装)
 - [快速开始](#快速开始)
   - [公众号排版](#公众号排版)
@@ -23,6 +24,7 @@
 | `pdf-to-html` | 把论文 PDF 转成可全文阅读的英中双语对照网页 | [`skills/pdf-to-html/`](skills/pdf-to-html/) |
 | `lieflat-less-ai-tone` | 基于语料研究的去 AI 味检测与最小改写（外部引用） | [GitHub 仓库](https://github.com/larashero3-dotcom/lieflat-less-ai-tone) |
 | `diagram-design` | 生成单文件 HTML + SVG 的编辑式图表（外部引用） | [GitHub 仓库](https://github.com/cathrynlavery/diagram-design) |
+| `bestpaper-writing` | 按获奖论文写法起草 ML/CV 论文标题、摘要、引言、方法与实验（外部引用） | [GitHub 仓库](https://github.com/gulucaptain/Best-Paper-Writing-Skill) |
 
 ## Skill 介绍
 
@@ -72,15 +74,29 @@
 
 > 图片来自上游仓库 README。
 
+### bestpaper-writing
+
+> 外部引用：本仓库不收录源文件，仅链接到 [gulucaptain/Best-Paper-Writing-Skill](https://github.com/gulucaptain/Best-Paper-Writing-Skill)。
+
+- **输入**：研究要点（可填离线信息表并导出 JSON）、已有摘要或摘要加引言，可直接给出 LaTeX 模板。
+- **输出**：按获奖论文写法起草标题、摘要、引言、方法与实验，附配图规划与 Figure 1；未给的数字、基线、引用只留 `[TODO]`，不编造。
+- **流程**：信息补全 → 论文类型路由 → 主张与证据表 → 段落骨架 → 对照范例起草 → 检查器校验并输出作者报告。
+- **特点**：语料取自 2021–2025 年 60 篇 CVPR / ICCV / NeurIPS 获奖论文（55 篇提炼规则、5 篇留出测试）；八类论文各有论证路线；`check_draft.py` / `style_metrics.py` / `check_figures.py` 对照语料分布自检；可直接写入 CVPR 作者模板。许可 CC BY 4.0（范例摘录除外）。
+
+![Best-Paper-Writing 工作流](https://raw.githubusercontent.com/gulucaptain/Best-Paper-Writing-Skill/main/assets/workflow_zh.svg)
+
+> 图片来自上游仓库 README。
+
 ## 安装
 
 把所需 skill 的整个目录交给 Agent，让它自己读取 `SKILL.md` 完成安装与配置即可。
 
-外部引用的两个 skill 不在本仓库内，可用 Agent Skills 包管理器直接安装：
+外部引用的三个 skill 不在本仓库内，可用 Agent Skills 包管理器直接安装：
 
 ```bash
 npx skills add larashero3-dotcom/lieflat-less-ai-tone
 npx skills add cathrynlavery/diagram-design
+npx skills add gulucaptain/Best-Paper-Writing-Skill
 ```
 
 ## 快速开始
