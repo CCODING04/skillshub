@@ -1,6 +1,6 @@
 # skillshub
 
-可复用的 Agent Skill 集合。当前收录 **5 个 skill** · **v1**（其中 3 个为 README 外部引用）。
+可复用的 Agent Skill 集合。当前收录 **6 个 skill** · **v1**（其中 4 个为 README 外部引用）。
 
 ## 目录
 
@@ -11,6 +11,7 @@
   - [lieflat-less-ai-tone](#lieflat-less-ai-tone)
   - [diagram-design](#diagram-design)
   - [bestpaper-writing](#bestpaper-writing)
+  - [stringers](#stringers)
 - [安装](#安装)
 - [快速开始](#快速开始)
   - [公众号排版](#公众号排版)
@@ -25,6 +26,7 @@
 | `lieflat-less-ai-tone` | 基于语料研究的去 AI 味检测与最小改写（外部引用） | [GitHub 仓库](https://github.com/larashero3-dotcom/lieflat-less-ai-tone) |
 | `diagram-design` | 生成单文件 HTML + SVG 的编辑式图表（外部引用） | [GitHub 仓库](https://github.com/cathrynlavery/diagram-design) |
 | `bestpaper-writing` | 按获奖论文写法起草 ML/CV 论文标题、摘要、引言、方法与实验（外部引用） | [GitHub 仓库](https://github.com/gulucaptain/Best-Paper-Writing-Skill) |
+| `stringers` | 独立移动 App 出海的工具箱：UI 风格、动效、付费墙、ASO、市场情报与过审预检（外部引用） | [GitHub 仓库](https://github.com/komako-workshop/stringers) |
 
 ## Skill 介绍
 
@@ -87,16 +89,30 @@
 
 > 图片来自上游仓库 README。
 
+### stringers
+
+> 外部引用：本仓库不收录源文件，仅链接到 [komako-workshop/stringers](https://github.com/komako-workshop/stringers)。
+
+- **输入**：移动端界面设计或改版、动效与付费墙参考、推广视频脚本、商店截图与 ASO 优化、赛道/竞品查询，或提审预检请求。
+- **输出**：按轨道给出 `DESIGN.md` 视觉规范、60fps 动效源码、付费墙 `FLOW.md` 实拆、广告逐帧拆解、ASO 文案与 `1290×2796` 截图方案、市场情报清单，或只读预检报告。
+- **流程**：按用户意图只加载对应轨道 → 用免登录素材库与离线扫描器取真值 → 最小改动落到产品代码或文档；组合需求按市场 → 付费墙 → 视觉 → 动效 → 预检 → ASO → 推广顺序推进。
+- **特点**：七个轨道免登录可用；300+ 套 iOS 实渲风格、100 个真机 60fps 动效、166+ 款实采引导与付费墙（附收费差评反噬率）、814 条常青广告、1,000 款高收入商店页、52 万 App 商业情报，以及 26 条规则的离线过审预检器；可选登录解锁 20 工具 MCP。许可 MIT。
+
+![Stringers 独立 App 出海全家桶](https://raw.githubusercontent.com/komako-workshop/stringers/main/brand/png/readme-hero.png)
+
+> 图片来自上游仓库 README。
+
 ## 安装
 
 把所需 skill 的整个目录交给 Agent，让它自己读取 `SKILL.md` 完成安装与配置即可。
 
-外部引用的三个 skill 不在本仓库内，可用 Agent Skills 包管理器直接安装：
+外部引用的四个 skill 不在本仓库内，可用 Agent Skills 包管理器直接安装：
 
 ```bash
 npx skills add larashero3-dotcom/lieflat-less-ai-tone
 npx skills add cathrynlavery/diagram-design
 npx skills add gulucaptain/Best-Paper-Writing-Skill
+npx skills add komako-workshop/stringers
 ```
 
 ## 快速开始
